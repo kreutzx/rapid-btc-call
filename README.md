@@ -1,0 +1,5 @@
+[![bounty](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/kreutzx/rapid-btc-call/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+[![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/kreutzx/rapid-btc-call/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8?utm_source=github&utm_medium=readme&utm_campaign=u-anii-rapid-btc-call-sprint-5befcdb8)
+
+This entry calls Bitcoin reclaiming $49,000 within 24 hours, reading the sub-$46k print as a liquidation wick into thin weekend books, with the call dead below $44,700. Running `main.py` writes that call to `entry.txt` in the directory named by `MAKEFUN_OUTPUT_DIR`.
